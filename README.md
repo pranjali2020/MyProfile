@@ -1,10 +1,14 @@
-# pranjali2020.github.io
+# MyProfile
 
 Personal portfolio site. Single self-contained `index.html`: no build step, no
 dependencies, no external requests. Styles and script are inline so the page
 renders from one file.
 
-**Live:** https://pranjali2020.github.io/
+**Live:** https://pranjali2020.github.io/MyProfile/
+
+Served by GitHub Pages from `main` at `/(root)`. Because the repo is not named
+`pranjali2020.github.io`, Pages is enabled explicitly in
+Settings > Pages rather than automatically.
 
 ## Editing
 
